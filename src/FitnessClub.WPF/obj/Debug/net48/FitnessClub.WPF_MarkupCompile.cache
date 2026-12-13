@@ -1,0 +1,20 @@
+﻿FitnessClub.WPF
+
+
+winexe
+C#
+.cs
+C:\Users\Deniska\Documents\Проект по умолчанию\FitnessClubCoursework\src\FitnessClub.WPF\obj\Debug\net48\
+FitnessClub.WPF
+none
+false
+TRACE;DEBUG;NETFRAMEWORK;NET48;
+C:\Users\Deniska\Documents\Проект по умолчанию\FitnessClubCoursework\src\FitnessClub.WPF\App.xaml
+16716837415
+
+21-1031736711
+20-1552774470
+Dialogs\ClassEditWindow.xaml;Dialogs\ClientEditWindow.xaml;Dialogs\MembershipEditWindow.xaml;Dialogs\TrainerEditWindow.xaml;Dialogs\UserEditWindow.xaml;Dialogs\VisitEditWindow.xaml;LoginWindow.xaml;MainWindow.xaml;Views\ClassesView.xaml;Views\ClientsView.xaml;Views\DashboardView.xaml;Views\MembershipsView.xaml;Views\ReportsView.xaml;Views\TrainersView.xaml;Views\UsersView.xaml;Views\VisitsView.xaml;
+
+False
+

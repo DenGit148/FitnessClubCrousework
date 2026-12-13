@@ -1,0 +1,125 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>FitnessClub.API</name>
+    </assembly>
+    <members>
+        <member name="T:FitnessClub.API.Controllers.AuthController">
+            <summary>Авторизация пользователей API.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.AuthController.Login(FitnessClub.API.Models.LoginRequest)">
+            <summary>Получение JWT-токена по логину и паролю.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.AuthController.Me">
+            <summary>Сведения о текущем пользователе.</summary>
+        </member>
+        <member name="T:FitnessClub.API.Controllers.ClassesController">
+            <summary>Расписание групповых занятий.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ClassesController.Get(System.Nullable{System.Int32})">
+            <summary>Список занятий с фильтром по дню недели.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ClassesController.Create(FitnessClub.API.Models.ClassSaveDto)">
+            <summary>Добавление занятия. Доступно администратору.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ClassesController.Update(System.Int32,FitnessClub.API.Models.ClassSaveDto)">
+            <summary>Изменение занятия. Доступно администратору.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ClassesController.Delete(System.Int32)">
+            <summary>Удаление занятия. Доступно администратору.</summary>
+        </member>
+        <member name="T:FitnessClub.API.Controllers.ClientsController">
+            <summary>Работа со сведениями о клиентах.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ClientsController.GetClients(System.String,System.Nullable{System.Int32})">
+            <summary>Список клиентов с поиском по ФИО, телефону и виду абонемента.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ClientsController.GetClient(System.Int32)">
+            <summary>Карточка клиента с абонементами и последними посещениями.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ClientsController.CreateClient(FitnessClub.API.Models.ClientSaveDto)">
+            <summary>Добавление клиента. Доступно администратору.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ClientsController.UpdateClient(System.Int32,FitnessClub.API.Models.ClientSaveDto)">
+            <summary>Изменение данных клиента. Доступно администратору.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ClientsController.DeleteClient(System.Int32)">
+            <summary>Удаление клиента. Доступно администратору.</summary>
+        </member>
+        <member name="T:FitnessClub.API.Controllers.MembershipsController">
+            <summary>Учёт абонементов клиентов.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.MembershipsController.Get(System.Nullable{System.Int32},System.String)">
+            <summary>Список абонементов с фильтром по клиенту и состоянию.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.MembershipsController.Create(FitnessClub.API.Models.MembershipSaveDto)">
+            <summary>Оформление абонемента. Доступно администратору.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.MembershipsController.Update(System.Int32,FitnessClub.API.Models.MembershipSaveDto)">
+            <summary>Изменение абонемента. Доступно администратору.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.MembershipsController.Delete(System.Int32)">
+            <summary>Удаление абонемента. Доступно администратору.</summary>
+        </member>
+        <member name="T:FitnessClub.API.Controllers.MembershipTypesController">
+            <summary>Справочник видов абонементов.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.MembershipTypesController.Get">
+            <summary>Список видов абонементов.</summary>
+        </member>
+        <member name="T:FitnessClub.API.Controllers.ReportsController">
+            <summary>Отчёты по работе фитнес-клуба.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ReportsController.Attendance(System.Nullable{System.DateTime},System.Nullable{System.DateTime})">
+            <summary>Отчёт о посещаемости за период.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.ReportsController.Expiring(System.Int32)">
+            <summary>Абонементы, срок действия которых истекает в ближайшие дни.</summary>
+        </member>
+        <member name="T:FitnessClub.API.Controllers.TrainersController">
+            <summary>Сведения о тренерах.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.TrainersController.Get(System.Nullable{System.Boolean})">
+            <summary>Список тренеров.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.TrainersController.Create(FitnessClub.API.Models.TrainerSaveDto)">
+            <summary>Добавление тренера. Доступно администратору.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.TrainersController.Update(System.Int32,FitnessClub.API.Models.TrainerSaveDto)">
+            <summary>Изменение данных тренера. Доступно администратору.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.TrainersController.Delete(System.Int32)">
+            <summary>Удаление тренера. Доступно администратору.</summary>
+        </member>
+        <member name="T:FitnessClub.API.Controllers.UsersController">
+            <summary>Управление учётными записями пользователей.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.UsersController.Get">
+            <summary>Список пользователей.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.UsersController.Create(FitnessClub.API.Models.UserSaveDto)">
+            <summary>Создание пользователя.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.UsersController.Update(System.Int32,FitnessClub.API.Models.UserSaveDto)">
+            <summary>Изменение пользователя.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.UsersController.Delete(System.Int32)">
+            <summary>Удаление пользователя.</summary>
+        </member>
+        <member name="T:FitnessClub.API.Controllers.VisitsController">
+            <summary>Запись клиентов на занятия и отметки о посещении.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.VisitsController.Get(System.Nullable{System.DateTime},System.Nullable{System.DateTime},System.Nullable{System.Int32})">
+            <summary>Список записей за период.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.VisitsController.Create(FitnessClub.API.Models.VisitCreateDto)">
+            <summary>Запись клиента на занятие.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.VisitsController.SetAttendance(System.Int32,FitnessClub.API.Models.VisitAttendDto)">
+            <summary>Изменение отметки о посещении.</summary>
+        </member>
+        <member name="M:FitnessClub.API.Controllers.VisitsController.Delete(System.Int32)">
+            <summary>Удаление записи на занятие.</summary>
+        </member>
+    </members>
+</doc>

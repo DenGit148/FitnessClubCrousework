@@ -1,0 +1,52 @@
+<UserControl x:Class="FitnessClub.WPF.Views.ClassesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Style="{StaticResource CardBorder}" Padding="16" Margin="0,0,0,14">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="День недели" Style="{StaticResource MutedText}" Margin="0,0,10,0"/>
+                    <ComboBox x:Name="CbWeekday" Style="{StaticResource InputCombo}" Width="200"
+                              DisplayMemberPath="Name" SelectedValuePath="Value"
+                              SelectionChanged="CbWeekday_SelectionChanged"/>
+                    <Button Content="Показать" Style="{StaticResource PrimaryButton}" Margin="14,0,0,0" Click="BtnSearch_Click"/>
+                    <Button Content="Сбросить" Style="{StaticResource SecondaryButton}" Margin="8,0,0,0" Click="BtnReset_Click"/>
+                </StackPanel>
+
+                <Grid Grid.Row="1" Margin="0,12,0,0">
+                    <TextBlock x:Name="TbCount" Style="{StaticResource MutedText}" VerticalAlignment="Center"/>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                        <Button x:Name="BtnAdd" Content="Добавить" Style="{StaticResource PrimaryButton}" Click="BtnAdd_Click"/>
+                        <Button x:Name="BtnEdit" Content="Изменить" Style="{StaticResource SecondaryButton}" Margin="8,0,0,0" Click="BtnEdit_Click"/>
+                        <Button x:Name="BtnDelete" Content="Удалить" Style="{StaticResource DangerButton}" Margin="8,0,0,0" Click="BtnDelete_Click"/>
+                    </StackPanel>
+                </Grid>
+            </Grid>
+        </Border>
+
+        <Border Grid.Row="1" Style="{StaticResource CardBorder}" Padding="0" ClipToBounds="True">
+            <DataGrid x:Name="GridClasses" Style="{StaticResource GridStyle}" MouseDoubleClick="GridClasses_MouseDoubleClick">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Код" Binding="{Binding ClassID}" Width="55"/>
+                    <DataGridTextColumn Header="Занятие" Binding="{Binding Title}" Width="*"/>
+                    <DataGridTextColumn Header="Тренер" Binding="{Binding TrainerName}" Width="170"/>
+                    <DataGridTextColumn Header="День" Binding="{Binding WeekdayName}" Width="65"/>
+                    <DataGridTextColumn Header="Время" Binding="{Binding TimeText}" Width="70"/>
+                    <DataGridTextColumn Header="Мин." Binding="{Binding DurationMin}" Width="60"/>
+                    <DataGridTextColumn Header="Зал" Binding="{Binding Hall}" Width="80"/>
+                    <DataGridTextColumn Header="Мест" Binding="{Binding Capacity}" Width="65"/>
+                    <DataGridTextColumn Header="Записей" Binding="{Binding Booked}" Width="75"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+    </Grid>
+</UserControl>
